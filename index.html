@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Analândia em Alerta</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        🛡️ Analândia em Alerta
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="denuncia.html">Denúncia</a></li>
+            <li><a href="estatisticas.html">Estatísticas</a></li>
+            <li><a href="contatos.html">Contatos</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Analândia em Alerta</h1>
+
+        <p>
+            Juntos por um bairro mais seguro.
+        </p>
+
+        <a href="denuncia.html" class="btn">
+            Fazer Denúncia
+        </a>
+
+    </div>
+
+    <div class="hero-img">
+
+        <!-- Coloque aqui a imagem do mascote -->
+        <img src="mascote.png" alt="Mascote">
+
+    </div>
+
+</section>
+
+<section class="contador">
+
+    <h2>
+        Estamos há
+        <span id="diasSemCrime">
+            0
+        </span>
+        dias sem crimes relatados.
+    </h2>
+
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <h3>📝 Denúncias</h3>
+
+        <p>
+            Registre ocorrências de forma rápida.
+        </p>
+
+        <a href="denuncia.html">
+            Saiba Mais
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>📊 Estatísticas</h3>
+
+        <p>
+            Acompanhe os dados do bairro.
+        </p>
+
+        <a href="estatisticas.html">
+            Saiba Mais
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>☎️ Contatos</h3>
+
+        <p>
+            Telefones úteis de emergência.
+        </p>
+
+        <a href="contatos.html">
+            Saiba Mais
+        </a>
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>Analândia em Alerta</h3>
+
+    <p>
+        Sistema Comunitário de Segurança
+    </p>
+
+    <br>
+
+    <p>
+        Desenvolvido por:
+    </p>
+
+    <p>
+        Ana Luiza Francisca de Souza<br>
+        Leticia Oliveira da Silva<br>
+        Lohanny Saldanha Da Silva<br>
+        Vitoria Angelina dos Santos Zacarias<br>
+        Yasmin Gomes Da Silva
+    </p>
+
+    <br>
+
+    <p>
+        Apoio:
+        Professor Thiago Richard De Souza Rodrigues
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Registrar Denúncia</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.formulario{
+    max-width:800px;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.formulario h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0c2d6b;
+}
+
+.campo{
+    margin-bottom:20px;
+}
+
+.campo label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.campo input,
+.campo select,
+.campo textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.campo textarea{
+    height:150px;
+}
+
+.botao{
+    width:100%;
+    background:#0c2d6b;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.botao:hover{
+    background:#ffc107;
+    color:black;
+}
+
+.sucesso{
+    margin-top:20px;
+    text-align:center;
+    color:green;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🛡️ Analândia em Alerta
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Início</a></li>
+<li><a href="denuncia.html">Denúncia</a></li>
+<li><a href="estatisticas.html">Estatísticas</a></li>
+<li><a href="contatos.html">Contatos</a></li>
+<li><a href="sobre.html">Sobre</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="formulario">
+
+<h1>Registrar Denúncia</h1>
+
+<form id="formDenuncia">
+
+<div class="campo">
+<label>Tipo da Ocorrência</label>
+
+<select id="tipo" required>
+<option value="">Selecione</option>
+<option>Furto</option>
+<option>Roubo</option>
+<option>Vandalismo</option>
+<option>Tráfico de Drogas</option>
+<option>Iluminação Pública</option>
+<option>Perturbação do Sossego</option>
+<option>Outro</option>
+</select>
+</div>
+
+<div class="campo">
+<label>Local da Ocorrência</label>
+
+<input
+type="text"
+id="local"
+required>
+</div>
+
+<div class="campo">
+<label>Data da Ocorrência</label>
+
+<input
+type="date"
+id="data"
+required>
+</div>
+
+<div class="campo">
+<label>Descrição</label>
+
+<textarea
+id="descricao"
+required></textarea>
+</div>
+
+<div class="campo">
+<label>
+
+<input
+type="checkbox"
+id="anonima">
+
+Denúncia Anônima
+
+</label>
+</div>
+
+<button
+type="submit"
+class="botao">
+
+Enviar Denúncia
+
+</button>
+
+</form>
+
+<div
+class="sucesso"
+id="mensagem">
+</div>
+
+</section>
+
+<footer>
+
+<h3>Analândia em Alerta</h3>
+
+<p>
+Juntos por um bairro mais seguro.
+</p>
+
+</footer>
+
+<script>
+
+const formulario =
+document.getElementById("formDenuncia");
+
+formulario.addEventListener(
+"submit",
+function(event){
+
+event.preventDefault();
+
+const denuncia = {
+
+tipo:
+document.getElementById("tipo").value,
+
+local:
+document.getElementById("local").value,
+
+data:
+document.getElementById("data").value,
+
+descricao:
+document.getElementById("descricao").value,
+
+anonima:
+document.getElementById("anonima").checked
+
+};
+
+let denuncias =
+
+JSON.parse(
+localStorage.getItem("denuncias")
+)
+
+|| [];
+
+denuncias.push(denuncia);
+
+localStorage.setItem(
+"denuncias",
+JSON.stringify(denuncias)
+);
+
+document.getElementById(
+"mensagem"
+).innerHTML =
+
+"✅ Denúncia registrada com sucesso!";
+
+formulario.reset();
+
+});
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Estatísticas</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:50px auto;
+}
+
+.card-total{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    margin-bottom:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.grafico{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🛡️ Analândia em Alerta
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Início</a></li>
+<li><a href="denuncia.html">Denúncia</a></li>
+<li><a href="estatisticas.html">Estatísticas</a></li>
+<li><a href="contatos.html">Contatos</a></li>
+<li><a href="sobre.html">Sobre</a></li>
+</ul>
+</nav>
+
+</header>
+
+<div class="container">
+
+<div class="card-total">
+
+<h2>Total de Denúncias</h2>
+
+<h1 id="totalDenuncias">0</h1>
+
+</div>
+
+<div class="grafico">
+
+<canvas id="graficoTipos"></canvas>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Analândia em Alerta</h3>
+
+<p>Juntos por um bairro mais seguro.</p>
+
+</footer>
+
+<script>
+
+const denuncias =
+JSON.parse(
+localStorage.getItem("denuncias")
+) || [];
+
+document.getElementById(
+"totalDenuncias"
+).innerText = denuncias.length;
+
+const contagem = {};
+
+denuncias.forEach(item => {
+
+if(contagem[item.tipo]){
+    contagem[item.tipo]++;
+}
+else{
+    contagem[item.tipo] = 1;
+}
+
+});
+
+const labels =
+Object.keys(contagem);
+
+const valores =
+Object.values(contagem);
+
+new Chart(
+document.getElementById("graficoTipos"),
+{
+type:'bar',
+
+data:{
+labels:labels,
+
+datasets:[{
+label:'Quantidade de Ocorrências',
+data:valores,
+backgroundColor:[
+'#0c2d6b',
+'#14439c',
+'#ffc107',
+'#4caf50',
+'#ff5722',
+'#9c27b0'
+]
+}]
+},
+
+options:{
+responsive:true,
+plugins:{
+legend:{
+display:false
+}
+}
+}
+}
+);
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Painel Administrativo</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.painel{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+}
+
+.denuncia{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="painel">
+
+<h1>Painel Administrativo</h1>
+
+<button onclick="sair()">
+Sair
+</button>
+
+<div id="listaDenuncias"></div>
+
+</div>
+
+<script>
+
+if(
+localStorage.getItem("logado")
+!== "sim"
+){
+window.location.href =
+"login.html";
+}
+
+const denuncias =
+JSON.parse(
+localStorage.getItem("denuncias")
+) || [];
+
+let html = "";
+
+denuncias.forEach(d => {
+
+html += `
+<div class="denuncia">
+
+<h3>${d.tipo}</h3>
+
+<p><strong>Local:</strong> ${d.local}</p>
+
+<p><strong>Data:</strong> ${d.data}</p>
+
+<p><strong>Descrição:</strong> ${d.descricao}</p>
+
+</div>
+`;
+
+});
+
+document.getElementById(
+"listaDenuncias"
+).innerHTML = html;
+
+function sair(){
+
+localStorage.removeItem(
+"logado"
+);
+
+window.location.href =
+"index.html";
+
+}
+
+</script>
+
+</body>
+</html>
+Usuário: admin
+Senha: 123456
